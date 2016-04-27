@@ -1,0 +1,39 @@
+Welcome to the Free-Code-Camp---Missing-Letters- wiki!
+
+
+**# Free Code Camp - Missing Letters **
+
+function fearNotLetter(str) {
+var newStr = str.split('');
+var endNumber = newStr.length -1;
+var endLetter = newStr[endNumber];
+var finalStr = newStr[endNumber].charCodeAt();
+var startStr = str.charCodeAt();
+
+var y = 0;
+var noneMissing = 0;
+var missingArray = [];
+str2 = String.fromCharCode();
+console.log(finalStr);
+for (x = startStr; x <= finalStr; x++){
+if(newStr[y] != String.fromCharCode(x) ){
+newStr.splice(y,0,String.fromCharCode(x));
+noneMissing = 1;
+missingArray.push(String.fromCharCode(x));
+
+
+}
+console.log(newStr);
+startStr++;
+y++;
+}
+	if(noneMissing == 1){
+  console.log(missingArray.join());
+  }
+  else{
+  return undefined;
+  }
+  
+}
+
+fearNotLetter("abcf");
